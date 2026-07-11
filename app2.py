@@ -7,5 +7,5 @@ def greet(name):
 
 
 if __name__ == "__main__":
-    user = "World"
+    user = "Cleanup"
     print(greet(user))
